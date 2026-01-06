@@ -1,0 +1,27 @@
+fileFormatVersion: 2
+guid: e247decdbc42ff54abda97aff5fa52d8
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - TextoPergunta: {instanceID: 0}
+  - TextoResposta1: {instanceID: 0}
+  - TextoResposta2: {instanceID: 0}
+  - TextoResposta3: {instanceID: 0}
+  - TextoResposta4: {instanceID: 0}
+  - Pontos: {instanceID: 0}
+  - botao1: {instanceID: 0}
+  - botao2: {instanceID: 0}
+  - botao3: {instanceID: 0}
+  - botao4: {instanceID: 0}
+  - fundo: {instanceID: 0}
+  - imagem1: {fileID: 2800000, guid: 04e03c51004cec349b6a809a550b2f59, type: 3}
+  - imagem2: {fileID: 2800000, guid: 76fa4ee1825676d4db1adcf8e189c0c4, type: 3}
+  - imagem3: {fileID: 2800000, guid: 206694aa19a12f94d9b1175cfd7113bd, type: 3}
+  - imagem4: {fileID: 2800000, guid: 4dbaed38e77c2b249978a21085430e89, type: 3}
+  - imagem5: {fileID: 2800000, guid: 206694aa19a12f94d9b1175cfd7113bd, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
